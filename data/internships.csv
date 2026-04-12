@@ -1,4 +1,1001 @@
 company,role,skills,stipend
-TechNova,Data Scientist,python;ml;statistics,15000
-WebSpark,Web Developer,html;css;javascript,12000
-DataCore,ML Engineer,python;ml,18000
+VisionAI184,Data Scientist,pandas;numpy;ml;statistics,11974
+DataBridge113,Data Scientist,ml;statistics;numpy;deep learning,21542
+DevSolutions3,Web Developer,javascript;react;html;css,11199
+AIVision164,DevOps Engineer,docker;kubernetes;aws;jenkins,10250
+CodeSphere124,Software Developer,java;git;sql;spring,15180
+CloudNet41,Web Developer,css;bootstrap;html;react,15711
+DataLogic120,UI UX Designer,prototyping;ui;figma;ux,9676
+SoftTech124,Web Developer,css;html;bootstrap;javascript,24922
+NetSecure1,Data Scientist,statistics;python;deep learning;numpy,15207
+AIVision69,Cloud Engineer,kubernetes;docker;linux;aws,9651
+TechSoft27,DevOps Engineer,kubernetes;jenkins;docker;aws,8435
+DataCore6,Cybersecurity Analyst,security;network security;linux;python,10659
+CloudNet84,DevOps Engineer,aws;kubernetes;docker;jenkins,14174
+WebNest87,UI UX Designer,prototyping;figma;ux;ui,14749
+MobileLab79,UI UX Designer,figma;ux;prototyping;ui,8702
+AIVision56,UI UX Designer,prototyping;ux;ui;figma,13073
+DesignHub65,Android Developer,java;kotlin;android;firebase,22943
+CodeCraft136,DevOps Engineer,docker;aws;kubernetes;jenkins,18401
+InsightAI180,Web Developer,css;javascript;react;bootstrap,14313
+DataLogic63,Web Developer,react;css;html;bootstrap,16184
+DesignHub79,Data Analyst,tableau;python;sql;excel,22662
+WebSpark150,DevOps Engineer,docker;jenkins;aws;kubernetes,9902
+AILabs108,Frontend Developer,vue;react;html;css,11249
+SecureSoft59,UI UX Designer,ux;prototyping;ui;figma,24169
+DevSolutions199,Web Developer,javascript;react;html;css,12384
+VisionAI57,Cybersecurity Analyst,linux;network security;python;security,18503
+SecureNet102,Software Developer,git;java;sql;spring,20687
+CloudVerse92,Web Developer,bootstrap;javascript;css;html,15347
+WebNest122,Frontend Developer,html;vue;react;javascript,11097
+AlgoWorks55,Frontend Developer,react;vue;javascript;html,20415
+SecureSoft152,ML Engineer,tensorflow;pytorch;python;ml,8267
+SecureNet6,Cybersecurity Analyst,security;network security;python;linux,10789
+DesignHub38,Software Developer,git;sql;java;spring,17229
+VisionAI134,Android Developer,java;kotlin;android;firebase,14137
+AlgoWorks29,Data Scientist,pandas;ml;statistics;python,16492
+DesignHub181,Android Developer,kotlin;firebase;java;android,9732
+DataBridge187,ML Engineer,ml;tensorflow;python;pytorch,15192
+GameForge186,ML Engineer,pytorch;python;tensorflow;ml,8983
+FinTechPro133,ML Engineer,ml;pytorch;python;tensorflow,18262
+AlgoWorks17,Web Developer,html;react;css;javascript,10737
+SecureNet5,Cloud Engineer,aws;docker;kubernetes;linux,16594
+TechNova161,Data Analyst,powerbi;python;sql;excel,19590
+TechSoft82,Cloud Engineer,linux;docker;kubernetes;aws,20825
+DataCore93,Frontend Developer,css;html;react;javascript,21300
+DataBridge79,UI UX Designer,ui;ux;figma;prototyping,18797
+AnalyticsHub62,Android Developer,firebase;kotlin;java;android,10881
+FinTechPro43,Frontend Developer,css;react;vue;html,24871
+CloudNet185,Cloud Engineer,aws;docker;kubernetes;linux,23474
+NetSecure195,Cybersecurity Analyst,python;network security;linux;security,22806
+SecureSoft48,Backend Developer,api;flask;sql;python,8372
+SoftTech63,Data Analyst,python;sql;powerbi;excel,19709
+DesignHub156,Frontend Developer,javascript;css;vue;html,9602
+DataBridge199,DevOps Engineer,aws;docker;jenkins;kubernetes,21484
+AIVision9,UI UX Designer,ux;prototyping;figma;ui,9013
+DevSolutions199,Frontend Developer,css;react;javascript;vue,17604
+CloudStack34,Data Scientist,python;deep learning;ml;pandas,18362
+MobileLab192,ML Engineer,pytorch;python;tensorflow;ml,22132
+WebCore140,UI UX Designer,prototyping;figma;ux;ui,12247
+DevSolutions73,Software Developer,git;java;sql;spring,12090
+SoftTech77,Backend Developer,sql;python;api;django,21184
+NetSecure141,Android Developer,firebase;kotlin;android;java,24389
+WebSpark165,UI UX Designer,ux;prototyping;figma;ui,9017
+DataCore147,DevOps Engineer,docker;aws;kubernetes;jenkins,10448
+GameForge115,ML Engineer,python;ml;tensorflow;pytorch,8359
+CodeCraft183,Backend Developer,sql;api;python;flask,10562
+WebSpark51,Android Developer,kotlin;java;android;firebase,12279
+DevSolutions64,UI UX Designer,figma;prototyping;ux;ui,19136
+SoftTech196,Data Analyst,powerbi;excel;tableau;python,11148
+NetSecure164,Frontend Developer,vue;html;css;react,17469
+CloudVerse26,Web Developer,html;css;bootstrap;javascript,10509
+SecureNet34,Backend Developer,flask;sql;python;django,18200
+PixelDesign188,Android Developer,kotlin;firebase;android;java,22347
+AppWorks23,Cloud Engineer,aws;linux;docker;kubernetes,9372
+DataBridge162,Software Developer,spring;git;java;sql,13235
+FinTechPro37,Android Developer,kotlin;android;java;firebase,12578
+CodeSphere139,Data Scientist,statistics;ml;pandas;deep learning,16562
+AppWorks34,Cloud Engineer,docker;kubernetes;aws;linux,14235
+AnalyticsHub163,Frontend Developer,html;vue;javascript;react,12827
+AlgoWorks75,Software Developer,sql;spring;git;java,21123
+AnalyticsHub146,Backend Developer,django;python;sql;api,10545
+MobileLab177,ML Engineer,pytorch;tensorflow;ml;python,16947
+CloudVerse18,ML Engineer,tensorflow;ml;pytorch;python,10211
+CodeSphere193,UI UX Designer,prototyping;ux;figma;ui,18528
+CodeCraft128,Data Analyst,sql;python;powerbi;tableau,18387
+AppWorks21,Cloud Engineer,linux;kubernetes;aws;docker,22728
+WebCore67,ML Engineer,tensorflow;ml;pytorch;python,10909
+WebCore49,Frontend Developer,react;html;vue;javascript,20026
+NetSecure4,ML Engineer,pytorch;tensorflow;ml;python,13096
+GameForge87,Frontend Developer,css;react;html;vue,13017
+NetSecure61,Data Analyst,excel;powerbi;tableau;python,9626
+WebSpark77,Android Developer,firebase;kotlin;android;java,9627
+SecureNet43,Web Developer,css;html;bootstrap;javascript,10466
+DesignHub70,Backend Developer,python;sql;django;api,12617
+AppWorks22,DevOps Engineer,aws;kubernetes;docker;jenkins,10363
+SecureSoft147,Data Analyst,excel;tableau;python;powerbi,13718
+VisionAI72,Android Developer,kotlin;java;firebase;android,10869
+CloudVerse188,Cloud Engineer,linux;kubernetes;docker;aws,22643
+DataBridge113,Web Developer,javascript;react;css;bootstrap,14897
+AIVision81,Cybersecurity Analyst,security;python;network security;linux,11288
+GameForge22,Cybersecurity Analyst,python;network security;security;linux,20295
+SoftTech167,Software Developer,sql;git;spring;java,18574
+AIVision121,Cloud Engineer,aws;docker;linux;kubernetes,17928
+CloudNet166,Frontend Developer,react;javascript;css;vue,21396
+InsightAI153,Data Scientist,ml;pandas;python;numpy,10284
+CloudStack7,DevOps Engineer,aws;docker;jenkins;kubernetes,16478
+CodeCraft81,Data Analyst,tableau;powerbi;excel;python,8886
+CloudNet93,UI UX Designer,prototyping;ux;figma;ui,11902
+CloudVerse62,ML Engineer,ml;pytorch;tensorflow;python,23227
+SecureNet162,Data Analyst,sql;powerbi;python;excel,21293
+FinTechPro11,Data Scientist,statistics;ml;python;pandas,24018
+CloudStack53,Data Analyst,powerbi;tableau;python;excel,18665
+CodeSphere23,Web Developer,javascript;react;bootstrap;css,10532
+SecureNet84,ML Engineer,python;ml;tensorflow;pytorch,20746
+TechSoft126,Android Developer,firebase;android;java;kotlin,15607
+SecureNet76,Cybersecurity Analyst,python;linux;security;network security,17009
+TechNova154,Backend Developer,flask;api;python;django,19829
+VisionAI118,Cloud Engineer,kubernetes;linux;aws;docker,12015
+WebCore24,Data Scientist,python;ml;statistics;deep learning,18977
+DataBridge188,Android Developer,java;android;kotlin;firebase,23246
+WebCore153,DevOps Engineer,docker;aws;kubernetes;jenkins,18567
+AppWorks148,Backend Developer,sql;flask;python;api,16094
+DesignHub27,Data Scientist,numpy;pandas;ml;deep learning,13361
+AppWorks170,Data Analyst,sql;powerbi;excel;python,17327
+MobileLab4,Backend Developer,python;api;django;flask,11371
+NetSecure125,Web Developer,bootstrap;javascript;css;html,18671
+PixelDesign27,DevOps Engineer,aws;kubernetes;docker;jenkins,22900
+InsightAI164,ML Engineer,tensorflow;python;pytorch;ml,12052
+CloudNet171,Android Developer,java;firebase;android;kotlin,20923
+AlgoWorks48,Backend Developer,sql;python;django;api,20735
+DataBridge174,DevOps Engineer,jenkins;aws;docker;kubernetes,16073
+PixelDesign24,Software Developer,sql;java;spring;git,8102
+CodeSphere193,Frontend Developer,vue;javascript;css;react,17961
+InsightAI8,Cybersecurity Analyst,python;security;network security;linux,18212
+CodeSphere153,Backend Developer,flask;django;python;api,13977
+WebSpark44,Cloud Engineer,aws;linux;docker;kubernetes,20779
+CloudVerse113,Web Developer,css;html;javascript;bootstrap,19496
+WebCore176,Software Developer,spring;sql;java;git,23134
+DataCore164,Data Scientist,numpy;pandas;deep learning;statistics,13295
+CloudStack1,Web Developer,html;react;bootstrap;css,15907
+SoftTech5,ML Engineer,python;pytorch;ml;tensorflow,10109
+AppWorks79,ML Engineer,tensorflow;ml;pytorch;python,22222
+FinTechPro140,Software Developer,java;sql;git;spring,17731
+DataBridge59,ML Engineer,pytorch;ml;python;tensorflow,21755
+FinTechPro56,Cloud Engineer,kubernetes;docker;linux;aws,23739
+InsightAI96,Cloud Engineer,kubernetes;docker;aws;linux,19804
+SecureNet120,Cloud Engineer,aws;kubernetes;linux;docker,24770
+GameForge149,Data Scientist,numpy;python;deep learning;pandas,13725
+SecureSoft78,DevOps Engineer,docker;aws;kubernetes;jenkins,20559
+AILabs68,Web Developer,html;react;javascript;css,17166
+AlgoWorks55,Web Developer,html;css;javascript;bootstrap,12691
+DataLogic94,Frontend Developer,react;html;css;javascript,10689
+DesignHub78,Cloud Engineer,docker;kubernetes;linux;aws,24414
+SecureSoft73,Cybersecurity Analyst,python;linux;network security;security,10942
+WebSpark114,Web Developer,bootstrap;css;react;javascript,17115
+CloudNet136,DevOps Engineer,aws;kubernetes;jenkins;docker,15685
+PixelDesign91,DevOps Engineer,aws;kubernetes;docker;jenkins,17481
+WebSpark17,Cybersecurity Analyst,linux;security;python;network security,13567
+SecureSoft10,UI UX Designer,figma;prototyping;ui;ux,16743
+TechNova85,Data Analyst,powerbi;tableau;excel;sql,19477
+AnalyticsHub79,UI UX Designer,ui;ux;figma;prototyping,9680
+SoftTech199,UI UX Designer,prototyping;ux;figma;ui,18435
+FinTechPro177,DevOps Engineer,docker;kubernetes;jenkins;aws,11615
+VisionAI178,Backend Developer,python;flask;django;api,22649
+WebSpark55,Data Scientist,numpy;deep learning;pandas;ml,14213
+AppWorks86,DevOps Engineer,aws;docker;jenkins;kubernetes,22084
+NetSecure61,Data Analyst,excel;sql;powerbi;tableau,8922
+SecureNet87,Data Scientist,pandas;deep learning;python;ml,14544
+WebNest126,Android Developer,android;java;kotlin;firebase,13945
+MobileLab125,Frontend Developer,react;javascript;css;html,10726
+TechNova196,Backend Developer,sql;flask;python;api,20588
+CodeCraft177,Data Scientist,pandas;statistics;numpy;deep learning,18481
+CodeCraft152,ML Engineer,pytorch;python;ml;tensorflow,10781
+DevSolutions7,Cybersecurity Analyst,python;linux;security;network security,16478
+SecureSoft143,Backend Developer,flask;django;api;python,22989
+AIVision96,Android Developer,android;kotlin;java;firebase,18826
+CloudVerse160,Web Developer,css;bootstrap;javascript;html,24799
+CodeSphere197,Data Analyst,excel;tableau;python;sql,8509
+InsightAI174,Web Developer,html;bootstrap;react;css,9091
+WebNest93,UI UX Designer,figma;ui;ux;prototyping,20948
+DesignHub128,Web Developer,javascript;html;react;bootstrap,12613
+NetSecure29,UI UX Designer,ui;prototyping;ux;figma,12492
+InsightAI72,Backend Developer,sql;django;api;python,11756
+SecureSoft152,Cloud Engineer,aws;linux;kubernetes;docker,9931
+SecureNet172,DevOps Engineer,docker;jenkins;kubernetes;aws,23546
+CloudStack103,DevOps Engineer,docker;kubernetes;jenkins;aws,15890
+FinTechPro16,Web Developer,bootstrap;react;javascript;css,11892
+CodeSphere9,Data Scientist,pandas;statistics;python;ml,21037
+AIVision111,Data Analyst,sql;excel;python;tableau,14020
+DesignHub160,Frontend Developer,vue;html;react;css,9546
+VisionAI7,Frontend Developer,vue;javascript;css;react,21434
+SecureSoft129,Web Developer,react;html;css;bootstrap,13271
+GameForge103,Android Developer,java;kotlin;android;firebase,23304
+CodeCraft108,Frontend Developer,html;vue;javascript;css,12832
+CodeSphere153,Web Developer,react;css;javascript;bootstrap,16982
+CloudVerse198,UI UX Designer,ux;ui;prototyping;figma,20935
+PixelDesign7,Backend Developer,sql;django;api;python,17068
+TechNova85,Android Developer,firebase;kotlin;android;java,21415
+AlgoWorks87,Cybersecurity Analyst,security;network security;python;linux,17918
+CodeSphere96,Android Developer,firebase;java;kotlin;android,8399
+DataCore115,ML Engineer,tensorflow;pytorch;python;ml,10552
+VisionAI139,DevOps Engineer,kubernetes;aws;docker;jenkins,20415
+AILabs86,Frontend Developer,javascript;react;vue;html,13045
+WebCore64,Software Developer,git;java;spring;sql,21430
+CodeCraft191,Cloud Engineer,linux;docker;aws;kubernetes,16135
+VisionAI195,Software Developer,java;git;spring;sql,23337
+TechSoft127,Android Developer,java;firebase;kotlin;android,16919
+AIVision53,Cybersecurity Analyst,python;security;linux;network security,18369
+CodeSphere151,Data Scientist,numpy;pandas;statistics;ml,12020
+CloudStack24,Cloud Engineer,kubernetes;linux;aws;docker,22438
+InsightAI154,ML Engineer,pytorch;python;tensorflow;ml,14503
+AlgoWorks30,Cloud Engineer,kubernetes;aws;docker;linux,17765
+DesignHub91,Data Scientist,statistics;python;ml;deep learning,12857
+DesignHub188,Backend Developer,flask;api;sql;django,21698
+CloudVerse193,Data Scientist,numpy;statistics;deep learning;python,17936
+CodeSphere110,Data Analyst,tableau;powerbi;sql;excel,12735
+FinTechPro135,Web Developer,html;react;bootstrap;javascript,8947
+TechNova109,DevOps Engineer,aws;kubernetes;jenkins;docker,16126
+MobileLab166,Android Developer,java;firebase;kotlin;android,14549
+VisionAI61,Data Scientist,statistics;numpy;ml;python,17427
+WebCore71,Cybersecurity Analyst,network security;linux;security;python,13456
+CodeSphere148,ML Engineer,pytorch;ml;tensorflow;python,11349
+DevSolutions67,Android Developer,firebase;kotlin;java;android,14323
+FinTechPro76,Web Developer,css;javascript;bootstrap;html,13973
+SecureNet62,Data Scientist,deep learning;statistics;pandas;numpy,16232
+DataLogic165,UI UX Designer,prototyping;ui;ux;figma,9854
+AnalyticsHub95,Data Analyst,python;excel;tableau;sql,21118
+DesignHub110,Web Developer,html;bootstrap;react;css,14540
+TechSoft105,Android Developer,kotlin;android;firebase;java,20221
+WebCore22,Software Developer,git;spring;sql;java,11349
+AIVision9,ML Engineer,python;ml;tensorflow;pytorch,16252
+AppWorks91,Backend Developer,django;python;api;sql,14784
+AnalyticsHub71,Android Developer,java;android;firebase;kotlin,10509
+AnalyticsHub112,Data Scientist,ml;deep learning;pandas;statistics,17599
+AppWorks108,ML Engineer,ml;pytorch;python;tensorflow,12661
+CodeSphere146,Cybersecurity Analyst,python;network security;security;linux,14345
+GameForge89,Cloud Engineer,linux;docker;aws;kubernetes,9033
+DataLogic84,Data Analyst,excel;sql;python;powerbi,16942
+InsightAI161,Cybersecurity Analyst,security;linux;network security;python,13211
+VisionAI149,Android Developer,java;kotlin;firebase;android,12072
+CloudVerse75,Web Developer,bootstrap;html;css;react,9262
+TechSoft128,Cybersecurity Analyst,python;linux;network security;security,23250
+SecureSoft124,UI UX Designer,prototyping;ux;ui;figma,10023
+InsightAI66,Backend Developer,django;python;flask;api,14937
+DesignHub172,Frontend Developer,css;react;vue;javascript,20989
+TechSoft196,Android Developer,android;java;kotlin;firebase,8508
+AIVision17,Android Developer,firebase;kotlin;android;java,17298
+NetSecure88,Cloud Engineer,kubernetes;linux;docker;aws,11521
+CloudVerse57,Cloud Engineer,docker;linux;kubernetes;aws,10265
+DevSolutions161,Data Scientist,deep learning;numpy;python;ml,18478
+VisionAI56,Cloud Engineer,aws;kubernetes;linux;docker,9885
+AIVision19,UI UX Designer,figma;ui;prototyping;ux,19054
+AlgoWorks165,ML Engineer,pytorch;ml;python;tensorflow,20475
+DataCore2,DevOps Engineer,kubernetes;jenkins;docker;aws,24734
+DesignHub81,Frontend Developer,javascript;react;css;vue,17550
+SecureNet17,Android Developer,android;firebase;kotlin;java,12595
+SecureSoft17,Data Scientist,ml;numpy;statistics;pandas,20927
+WebCore75,Cloud Engineer,docker;linux;aws;kubernetes,21897
+CloudNet18,Cloud Engineer,kubernetes;docker;aws;linux,24010
+CloudVerse53,Data Analyst,excel;tableau;powerbi;sql,22609
+TechNova59,Cybersecurity Analyst,linux;python;network security;security,22170
+DataCore55,Backend Developer,api;python;sql;django,19776
+DataBridge199,ML Engineer,pytorch;tensorflow;ml;python,21782
+FinTechPro132,Frontend Developer,css;html;vue;javascript,9255
+MobileLab148,Web Developer,javascript;css;bootstrap;html,23008
+PixelDesign181,Cybersecurity Analyst,network security;linux;python;security,8860
+SoftTech31,Backend Developer,python;flask;api;sql,19431
+GameForge168,Frontend Developer,javascript;html;vue;react,13333
+AILabs103,ML Engineer,pytorch;python;tensorflow;ml,16800
+CloudStack182,UI UX Designer,figma;ux;prototyping;ui,19823
+PixelDesign184,DevOps Engineer,jenkins;docker;aws;kubernetes,9038
+AnalyticsHub122,Android Developer,kotlin;android;java;firebase,11667
+AILabs193,Web Developer,javascript;html;bootstrap;react,9518
+DesignHub66,Data Scientist,numpy;ml;python;pandas,17943
+CodeSphere55,Software Developer,git;spring;java;sql,23951
+CloudNet113,UI UX Designer,ux;prototyping;ui;figma,10061
+AppWorks82,UI UX Designer,ux;ui;figma;prototyping,20994
+AIVision4,Data Scientist,statistics;pandas;numpy;deep learning,17232
+AppWorks69,Cybersecurity Analyst,linux;python;security;network security,16586
+CloudVerse52,DevOps Engineer,kubernetes;docker;aws;jenkins,23374
+CodeSphere174,Frontend Developer,html;vue;react;javascript,15214
+CodeSphere8,Cybersecurity Analyst,security;linux;network security;python,17310
+CloudStack53,Web Developer,react;html;css;javascript,9938
+SoftTech31,Data Scientist,ml;python;numpy;statistics,22129
+AILabs91,ML Engineer,pytorch;ml;tensorflow;python,23956
+CodeCraft52,Frontend Developer,vue;react;css;javascript,20700
+CloudNet181,Web Developer,react;html;bootstrap;css,16687
+CloudNet73,Web Developer,bootstrap;javascript;css;react,11432
+TechSoft112,Data Scientist,numpy;python;pandas;deep learning,9964
+WebSpark96,Cybersecurity Analyst,network security;linux;python;security,22143
+InsightAI35,Software Developer,java;sql;spring;git,22904
+CloudNet104,Cloud Engineer,docker;linux;kubernetes;aws,16481
+WebNest176,Data Scientist,pandas;deep learning;numpy;statistics,11918
+WebNest29,Data Scientist,python;numpy;statistics;pandas,11968
+CloudStack94,DevOps Engineer,aws;docker;kubernetes;jenkins,14793
+TechNova97,Frontend Developer,html;react;vue;css,11355
+AILabs131,Cloud Engineer,aws;linux;kubernetes;docker,12110
+AppWorks37,Android Developer,firebase;java;kotlin;android,16895
+WebNest84,Data Scientist,pandas;numpy;ml;statistics,10249
+DesignHub80,Backend Developer,django;sql;python;flask,23841
+DesignHub144,Backend Developer,python;api;sql;flask,10911
+CloudVerse39,Backend Developer,sql;python;django;api,22176
+VisionAI186,Web Developer,bootstrap;react;html;javascript,22460
+CloudNet33,Cloud Engineer,docker;aws;linux;kubernetes,20462
+CloudStack38,Software Developer,spring;java;git;sql,11153
+DataLogic161,Data Analyst,python;excel;powerbi;tableau,22812
+DataBridge141,ML Engineer,ml;pytorch;python;tensorflow,14802
+AnalyticsHub122,DevOps Engineer,docker;kubernetes;aws;jenkins,21135
+AnalyticsHub59,Web Developer,html;javascript;bootstrap;react,11216
+WebNest44,Android Developer,firebase;kotlin;java;android,12065
+DataLogic159,UI UX Designer,prototyping;ux;ui;figma,9539
+AIVision161,Backend Developer,python;api;flask;django,10639
+AppWorks191,UI UX Designer,ux;prototyping;ui;figma,24034
+InsightAI27,Frontend Developer,javascript;html;react;vue,8830
+FinTechPro198,DevOps Engineer,jenkins;aws;kubernetes;docker,18293
+DataCore104,Cybersecurity Analyst,python;network security;linux;security,19169
+AlgoWorks73,Android Developer,firebase;android;java;kotlin,14597
+FinTechPro189,ML Engineer,tensorflow;python;pytorch;ml,21119
+SecureSoft13,Web Developer,html;react;javascript;css,14577
+InsightAI9,UI UX Designer,ux;figma;prototyping;ui,23796
+CodeCraft79,Cybersecurity Analyst,linux;security;network security;python,19320
+AppWorks38,Data Analyst,tableau;powerbi;sql;python,16706
+CodeCraft155,Data Scientist,python;deep learning;pandas;ml,18479
+CloudStack200,Cybersecurity Analyst,security;linux;network security;python,24019
+WebCore191,UI UX Designer,ux;ui;figma;prototyping,22499
+AppWorks25,Data Analyst,powerbi;excel;sql;python,8979
+DataBridge153,Software Developer,git;spring;java;sql,16518
+CodeCraft187,Data Analyst,tableau;powerbi;excel;python,17042
+DesignHub114,Cybersecurity Analyst,security;linux;network security;python,10054
+VisionAI159,Frontend Developer,react;javascript;css;html,14554
+SecureNet103,Web Developer,javascript;bootstrap;css;react,17545
+DataLogic135,Data Analyst,sql;tableau;excel;powerbi,9740
+AppWorks4,DevOps Engineer,aws;docker;jenkins;kubernetes,20601
+TechNova98,Data Scientist,pandas;statistics;numpy;deep learning,20176
+CloudNet74,Android Developer,android;firebase;java;kotlin,17322
+VisionAI88,Android Developer,java;kotlin;android;firebase,23049
+PixelDesign45,Web Developer,bootstrap;react;html;css,21258
+CloudStack83,Cybersecurity Analyst,network security;linux;python;security,13263
+AnalyticsHub76,Backend Developer,sql;django;flask;api,12316
+CloudStack112,Data Scientist,ml;pandas;python;statistics,15061
+SoftTech179,Software Developer,java;spring;sql;git,9522
+GameForge22,DevOps Engineer,kubernetes;jenkins;aws;docker,12062
+DesignHub55,Data Scientist,deep learning;ml;pandas;python,14587
+SecureNet55,Cloud Engineer,kubernetes;linux;docker;aws,11326
+CodeCraft136,Software Developer,sql;spring;java;git,8646
+TechSoft70,UI UX Designer,ux;ui;prototyping;figma,14525
+DataBridge102,Android Developer,android;kotlin;java;firebase,23482
+CloudStack90,ML Engineer,ml;pytorch;tensorflow;python,24697
+SoftTech187,Cloud Engineer,docker;linux;aws;kubernetes,9219
+DevSolutions103,Backend Developer,python;flask;sql;api,15846
+CloudStack75,UI UX Designer,ui;figma;prototyping;ux,21206
+WebSpark120,Software Developer,spring;git;sql;java,19058
+PixelDesign149,Android Developer,kotlin;firebase;android;java,21437
+GameForge168,Software Developer,java;git;spring;sql,9035
+SecureNet104,Android Developer,firebase;kotlin;android;java,17355
+CloudNet104,Android Developer,firebase;android;kotlin;java,15710
+PixelDesign143,Cloud Engineer,linux;kubernetes;aws;docker,19795
+WebSpark93,Software Developer,java;sql;spring;git,23354
+DesignHub26,Android Developer,firebase;java;android;kotlin,14943
+WebSpark24,Data Scientist,numpy;python;statistics;deep learning,24112
+AIVision26,Cybersecurity Analyst,security;linux;python;network security,15708
+WebNest141,Android Developer,android;firebase;kotlin;java,8430
+InsightAI71,Cloud Engineer,docker;linux;kubernetes;aws,19135
+NetSecure126,ML Engineer,pytorch;python;ml;tensorflow,24585
+SoftTech102,Data Analyst,powerbi;tableau;excel;sql,18205
+SecureNet43,Cybersecurity Analyst,security;linux;network security;python,22063
+DesignHub25,Backend Developer,api;django;flask;python,16076
+CodeSphere120,Cloud Engineer,linux;aws;kubernetes;docker,12455
+SoftTech148,ML Engineer,python;ml;pytorch;tensorflow,19449
+MobileLab145,DevOps Engineer,jenkins;aws;docker;kubernetes,24867
+TechSoft155,UI UX Designer,prototyping;figma;ux;ui,11414
+NetSecure31,Data Scientist,ml;python;statistics;numpy,22358
+MobileLab115,ML Engineer,python;ml;pytorch;tensorflow,11981
+AppWorks89,UI UX Designer,ui;ux;prototyping;figma,10496
+CloudStack197,Data Analyst,python;tableau;powerbi;sql,9911
+AnalyticsHub169,Android Developer,kotlin;firebase;java;android,9889
+CodeCraft156,Frontend Developer,css;react;html;javascript,24972
+CodeCraft154,Data Analyst,sql;tableau;powerbi;python,9536
+FinTechPro56,Frontend Developer,html;react;css;javascript,21386
+DataLogic146,UI UX Designer,figma;ux;prototyping;ui,16251
+DataLogic57,Data Scientist,numpy;statistics;pandas;ml,23170
+AppWorks14,Data Scientist,statistics;python;deep learning;ml,8469
+CloudNet104,Frontend Developer,vue;javascript;css;html,20048
+DataCore98,Software Developer,spring;java;sql;git,8539
+CloudNet63,Cloud Engineer,docker;kubernetes;aws;linux,11078
+WebNest80,Web Developer,javascript;react;html;css,19957
+WebNest125,Cybersecurity Analyst,security;linux;python;network security,10830
+DataLogic30,Web Developer,html;css;react;bootstrap,16460
+AnalyticsHub57,ML Engineer,pytorch;ml;tensorflow;python,9857
+SecureSoft164,Cloud Engineer,docker;linux;kubernetes;aws,11979
+DevSolutions117,Frontend Developer,react;vue;html;javascript,16429
+VisionAI157,Cloud Engineer,linux;docker;kubernetes;aws,18388
+CloudNet49,Web Developer,javascript;bootstrap;html;css,12691
+AnalyticsHub146,Web Developer,bootstrap;javascript;react;html,24574
+AlgoWorks186,Android Developer,kotlin;java;firebase;android,24186
+WebNest158,Software Developer,sql;spring;git;java,10450
+CloudVerse124,Frontend Developer,react;vue;html;javascript,24494
+WebSpark11,Data Scientist,numpy;pandas;python;deep learning,9598
+SecureSoft73,Android Developer,firebase;java;kotlin;android,13572
+WebSpark198,Cybersecurity Analyst,python;network security;linux;security,13128
+TechSoft171,Cloud Engineer,docker;kubernetes;aws;linux,18399
+CloudStack128,UI UX Designer,figma;prototyping;ux;ui,13573
+AILabs123,Data Scientist,pandas;statistics;python;deep learning,19293
+WebNest51,Web Developer,javascript;bootstrap;html;css,21709
+GameForge56,DevOps Engineer,docker;jenkins;kubernetes;aws,23609
+PixelDesign136,Web Developer,react;javascript;bootstrap;html,13273
+AnalyticsHub128,Frontend Developer,react;html;javascript;css,16229
+WebCore65,Data Scientist,ml;deep learning;statistics;python,9987
+FinTechPro92,Data Analyst,powerbi;sql;python;excel,15573
+CloudVerse171,Cybersecurity Analyst,linux;security;network security;python,19292
+DataBridge116,UI UX Designer,ux;figma;ui;prototyping,12823
+DataLogic75,DevOps Engineer,docker;jenkins;kubernetes;aws,17003
+NetSecure68,DevOps Engineer,kubernetes;docker;jenkins;aws,21646
+MobileLab155,Frontend Developer,html;javascript;vue;react,9850
+DesignHub27,Software Developer,java;git;spring;sql,24182
+CodeSphere44,Cybersecurity Analyst,python;security;linux;network security,18994
+AILabs134,Data Analyst,tableau;powerbi;sql;excel,8881
+AIVision94,ML Engineer,pytorch;python;tensorflow;ml,24096
+DataLogic118,Frontend Developer,vue;react;css;html,9168
+InsightAI23,Android Developer,kotlin;java;android;firebase,9964
+WebSpark135,Data Analyst,tableau;powerbi;excel;python,14305
+NetSecure89,ML Engineer,python;ml;tensorflow;pytorch,21955
+DataLogic180,DevOps Engineer,aws;jenkins;docker;kubernetes,22867
+CodeSphere87,Data Scientist,ml;numpy;python;deep learning,9113
+TechNova107,Data Analyst,tableau;sql;excel;python,19089
+CloudNet20,UI UX Designer,figma;ui;ux;prototyping,11854
+TechNova147,Frontend Developer,javascript;css;html;react,24774
+AlgoWorks185,UI UX Designer,ux;figma;ui;prototyping,12146
+MobileLab180,Cybersecurity Analyst,security;network security;python;linux,10937
+VisionAI18,Data Analyst,excel;tableau;powerbi;sql,11721
+DataBridge100,Data Scientist,statistics;python;ml;pandas,9351
+CloudNet157,Cloud Engineer,kubernetes;aws;linux;docker,8822
+DataCore55,ML Engineer,tensorflow;python;pytorch;ml,8323
+TechSoft117,Backend Developer,django;sql;api;flask,17817
+CloudVerse41,DevOps Engineer,kubernetes;jenkins;aws;docker,11931
+DesignHub111,Cybersecurity Analyst,network security;security;python;linux,14380
+AlgoWorks96,Software Developer,git;sql;spring;java,9273
+CloudVerse165,Cloud Engineer,kubernetes;aws;docker;linux,10876
+WebNest16,Android Developer,firebase;android;kotlin;java,22258
+NetSecure85,Data Analyst,powerbi;sql;python;tableau,24061
+AIVision5,DevOps Engineer,kubernetes;docker;aws;jenkins,8968
+InsightAI125,ML Engineer,pytorch;tensorflow;python;ml,19155
+SoftTech22,Cybersecurity Analyst,linux;python;security;network security,13656
+AppWorks121,Cybersecurity Analyst,python;security;network security;linux,15328
+SoftTech179,Cloud Engineer,docker;linux;aws;kubernetes,10977
+CodeSphere46,Data Scientist,numpy;pandas;ml;statistics,17952
+MobileLab120,Data Scientist,deep learning;python;statistics;numpy,14662
+CloudStack7,Data Scientist,numpy;deep learning;python;pandas,15549
+AppWorks7,Cloud Engineer,kubernetes;docker;linux;aws,24556
+CodeCraft109,Cybersecurity Analyst,python;security;network security;linux,18510
+TechSoft68,Software Developer,sql;spring;git;java,13141
+TechNova82,Data Scientist,pandas;statistics;numpy;python,10680
+FinTechPro42,Cloud Engineer,aws;kubernetes;linux;docker,21835
+WebSpark117,DevOps Engineer,docker;aws;kubernetes;jenkins,8480
+TechSoft134,DevOps Engineer,jenkins;docker;kubernetes;aws,23063
+WebCore6,Android Developer,firebase;kotlin;android;java,12249
+AILabs136,Cloud Engineer,aws;docker;linux;kubernetes,21475
+CodeSphere85,Data Scientist,numpy;python;pandas;ml,13787
+NetSecure85,Web Developer,react;css;javascript;html,19132
+GameForge5,Software Developer,git;spring;java;sql,19954
+PixelDesign143,Frontend Developer,css;vue;html;javascript,19313
+VisionAI85,Cybersecurity Analyst,network security;linux;security;python,20784
+MobileLab178,Cybersecurity Analyst,network security;linux;security;python,16882
+TechNova65,Web Developer,html;react;bootstrap;css,16941
+VisionAI6,Backend Developer,python;flask;sql;api,19592
+VisionAI87,ML Engineer,ml;tensorflow;python;pytorch,20296
+CodeCraft183,Cloud Engineer,kubernetes;aws;docker;linux,12649
+TechNova113,Data Scientist,deep learning;ml;numpy;python,23048
+NetSecure160,UI UX Designer,ui;ux;figma;prototyping,16130
+SecureNet22,Data Scientist,pandas;python;ml;numpy,15621
+CloudStack16,UI UX Designer,ux;ui;prototyping;figma,17401
+DataBridge178,Software Developer,spring;java;git;sql,15293
+CloudVerse91,Data Analyst,sql;tableau;python;excel,19654
+PixelDesign113,Web Developer,css;react;javascript;html,22443
+NetSecure105,Data Scientist,python;statistics;ml;numpy,22158
+WebCore60,Cloud Engineer,aws;docker;kubernetes;linux,15094
+DataBridge167,Cloud Engineer,docker;kubernetes;aws;linux,24456
+WebCore67,Cloud Engineer,kubernetes;docker;aws;linux,10553
+SoftTech183,UI UX Designer,ui;prototyping;figma;ux,12816
+TechNova170,Web Developer,bootstrap;react;css;html,22061
+WebCore33,Cybersecurity Analyst,linux;network security;python;security,17130
+CloudNet31,Data Analyst,powerbi;excel;tableau;python,14016
+CodeCraft144,Cybersecurity Analyst,network security;security;linux;python,19528
+DataCore37,ML Engineer,ml;tensorflow;python;pytorch,17857
+SecureNet83,Cybersecurity Analyst,security;network security;python;linux,11642
+SecureNet91,Frontend Developer,javascript;html;vue;css,21399
+AlgoWorks79,Software Developer,sql;java;git;spring,16752
+AnalyticsHub123,Frontend Developer,css;html;javascript;react,23980
+AIVision190,UI UX Designer,ui;prototyping;ux;figma,16517
+CloudNet166,Frontend Developer,html;javascript;vue;react,22520
+SoftTech131,ML Engineer,pytorch;tensorflow;python;ml,14588
+MobileLab168,Frontend Developer,css;javascript;vue;react,16502
+DataLogic81,ML Engineer,python;ml;pytorch;tensorflow,18259
+InsightAI167,DevOps Engineer,docker;jenkins;kubernetes;aws,12972
+GameForge47,UI UX Designer,figma;prototyping;ui;ux,11409
+AnalyticsHub67,Frontend Developer,react;css;html;vue,19418
+AILabs177,DevOps Engineer,kubernetes;jenkins;docker;aws,9269
+CodeCraft122,Data Analyst,excel;powerbi;python;sql,17337
+CloudVerse126,ML Engineer,ml;pytorch;python;tensorflow,21340
+AIVision135,DevOps Engineer,docker;jenkins;kubernetes;aws,11626
+FinTechPro65,Cloud Engineer,aws;linux;kubernetes;docker,9333
+WebSpark151,Data Scientist,python;statistics;pandas;numpy,8373
+InsightAI8,Web Developer,react;javascript;css;html,11281
+CodeSphere87,UI UX Designer,ux;prototyping;figma;ui,12643
+PixelDesign95,UI UX Designer,ui;ux;prototyping;figma,11823
+CloudVerse193,Backend Developer,flask;api;sql;python,19284
+CodeCraft195,Software Developer,java;spring;git;sql,16592
+InsightAI156,Data Analyst,tableau;python;sql;powerbi,15226
+CloudStack161,DevOps Engineer,aws;docker;jenkins;kubernetes,8506
+AlgoWorks167,Software Developer,sql;spring;java;git,15356
+GameForge108,Web Developer,react;css;html;javascript,21826
+CloudStack64,Backend Developer,api;flask;python;django,17224
+CloudVerse150,ML Engineer,python;tensorflow;ml;pytorch,17550
+AIVision83,ML Engineer,python;tensorflow;pytorch;ml,21166
+WebSpark149,ML Engineer,python;pytorch;ml;tensorflow,14880
+AlgoWorks183,Cloud Engineer,linux;aws;kubernetes;docker,15598
+SecureSoft160,Data Analyst,python;tableau;powerbi;sql,15007
+WebNest5,Data Scientist,numpy;statistics;ml;pandas,8843
+DataBridge114,Frontend Developer,javascript;react;vue;css,11946
+TechSoft165,Software Developer,sql;java;git;spring,13364
+DataLogic183,Data Scientist,python;deep learning;statistics;pandas,17916
+TechNova69,Android Developer,firebase;kotlin;java;android,8456
+WebSpark115,Frontend Developer,vue;react;javascript;css,9956
+DataLogic93,Data Analyst,excel;powerbi;python;sql,13140
+TechSoft64,UI UX Designer,figma;prototyping;ux;ui,19769
+PixelDesign98,UI UX Designer,prototyping;figma;ui;ux,20235
+VisionAI29,ML Engineer,ml;python;pytorch;tensorflow,13193
+SecureSoft103,DevOps Engineer,aws;kubernetes;jenkins;docker,8541
+WebCore90,Software Developer,spring;git;java;sql,19118
+TechSoft105,UI UX Designer,prototyping;ui;ux;figma,19780
+DesignHub90,Frontend Developer,vue;css;javascript;html,10842
+InsightAI36,ML Engineer,tensorflow;python;ml;pytorch,20877
+DataCore71,Data Scientist,python;ml;deep learning;numpy,16242
+CodeCraft198,Data Analyst,powerbi;python;tableau;excel,15644
+CloudVerse119,Software Developer,git;java;sql;spring,24327
+TechNova162,Cloud Engineer,docker;linux;kubernetes;aws,15715
+WebCore135,ML Engineer,python;pytorch;ml;tensorflow,23385
+DesignHub22,Android Developer,java;kotlin;android;firebase,10700
+FinTechPro189,Frontend Developer,javascript;html;react;vue,17252
+CloudStack171,Frontend Developer,css;react;vue;html,18166
+SoftTech162,Cybersecurity Analyst,linux;python;network security;security,14003
+CodeCraft152,Web Developer,html;css;bootstrap;react,17577
+CodeCraft5,Android Developer,android;java;firebase;kotlin,13398
+CloudVerse53,UI UX Designer,prototyping;ui;figma;ux,21629
+DataLogic172,UI UX Designer,prototyping;figma;ux;ui,10874
+MobileLab194,Frontend Developer,react;html;vue;javascript,10033
+NetSecure74,Backend Developer,python;flask;sql;api,22798
+SecureSoft135,Frontend Developer,css;vue;react;javascript,20185
+SoftTech101,Frontend Developer,html;javascript;react;vue,22221
+GameForge192,Frontend Developer,react;css;html;javascript,12103
+SecureSoft129,DevOps Engineer,jenkins;kubernetes;docker;aws,24271
+TechSoft13,Cloud Engineer,docker;kubernetes;aws;linux,8104
+AILabs58,ML Engineer,ml;tensorflow;python;pytorch,14231
+InsightAI114,Frontend Developer,javascript;react;css;html,8548
+CodeCraft124,Data Analyst,sql;powerbi;excel;python,9228
+CloudVerse109,Web Developer,javascript;html;bootstrap;react,15379
+AppWorks91,Web Developer,css;bootstrap;react;html,8443
+PixelDesign96,Data Analyst,excel;tableau;sql;python,14842
+DesignHub183,Android Developer,firebase;kotlin;android;java,23483
+InsightAI16,Android Developer,android;kotlin;firebase;java,22471
+CodeSphere37,Frontend Developer,vue;css;javascript;html,10841
+DataBridge103,Cybersecurity Analyst,linux;network security;security;python,22724
+AppWorks192,ML Engineer,pytorch;ml;python;tensorflow,16735
+CloudStack86,Backend Developer,python;django;api;sql,24884
+SecureSoft199,DevOps Engineer,kubernetes;docker;jenkins;aws,14187
+DesignHub108,Data Analyst,excel;powerbi;tableau;sql,17886
+DesignHub13,Android Developer,android;kotlin;firebase;java,11577
+SoftTech177,UI UX Designer,ui;ux;figma;prototyping,19867
+TechNova174,Frontend Developer,react;css;javascript;html,19078
+SecureNet3,Android Developer,android;firebase;java;kotlin,20231
+AnalyticsHub19,Cybersecurity Analyst,python;network security;linux;security,14034
+SecureNet63,Cybersecurity Analyst,python;security;linux;network security,23784
+SecureNet118,Web Developer,html;react;css;bootstrap,20535
+SecureNet5,Frontend Developer,vue;css;react;html,18068
+DevSolutions175,Software Developer,java;git;spring;sql,12645
+DesignHub23,Data Scientist,numpy;python;pandas;ml,11034
+WebNest152,Frontend Developer,vue;css;javascript;html,9511
+CloudStack40,Backend Developer,python;flask;django;api,19225
+AIVision84,Cybersecurity Analyst,python;linux;security;network security,17413
+CodeSphere165,Cybersecurity Analyst,linux;python;network security;security,17808
+AIVision155,DevOps Engineer,aws;docker;kubernetes;jenkins,13818
+AlgoWorks123,Data Analyst,powerbi;python;excel;sql,24031
+CodeCraft61,DevOps Engineer,kubernetes;docker;jenkins;aws,19235
+DataBridge3,Web Developer,css;javascript;html;react,16129
+WebNest4,Cloud Engineer,aws;docker;kubernetes;linux,21880
+AppWorks95,DevOps Engineer,kubernetes;docker;jenkins;aws,8383
+CloudNet54,Software Developer,spring;sql;git;java,13575
+WebNest2,Data Analyst,tableau;excel;sql;powerbi,11489
+AIVision141,Android Developer,android;kotlin;java;firebase,8967
+DevSolutions47,Cloud Engineer,aws;kubernetes;docker;linux,17554
+CodeCraft120,Data Analyst,python;tableau;sql;excel,23701
+WebCore83,Software Developer,java;spring;git;sql,17396
+NetSecure97,Web Developer,javascript;react;css;bootstrap,24562
+DataCore93,Software Developer,sql;git;spring;java,22303
+SecureNet198,Backend Developer,django;python;api;flask,9393
+CloudVerse57,Cybersecurity Analyst,linux;network security;security;python,9792
+TechSoft124,ML Engineer,python;pytorch;ml;tensorflow,9757
+AIVision84,Frontend Developer,css;react;vue;javascript,13250
+GameForge56,Backend Developer,sql;flask;api;python,15008
+TechSoft10,Data Analyst,sql;python;powerbi;excel,23364
+CloudVerse67,Backend Developer,sql;flask;python;api,12357
+TechNova90,Software Developer,java;git;spring;sql,24167
+AlgoWorks194,Web Developer,bootstrap;javascript;html;react,23604
+TechNova32,Cloud Engineer,kubernetes;aws;linux;docker,19685
+AlgoWorks148,Data Analyst,python;tableau;sql;powerbi,16134
+FinTechPro34,Data Scientist,numpy;statistics;pandas;ml,20660
+AIVision150,ML Engineer,ml;python;pytorch;tensorflow,13022
+CloudNet38,Data Scientist,pandas;statistics;python;numpy,18355
+CloudNet144,Data Scientist,statistics;pandas;deep learning;python,19492
+SoftTech144,Frontend Developer,vue;javascript;html;css,24818
+CloudStack120,Android Developer,android;kotlin;firebase;java,9463
+SoftTech155,DevOps Engineer,aws;kubernetes;jenkins;docker,14031
+WebCore101,Data Scientist,numpy;python;deep learning;statistics,20964
+TechNova143,Android Developer,firebase;kotlin;java;android,9121
+DevSolutions78,Frontend Developer,css;javascript;react;vue,9007
+GameForge49,DevOps Engineer,aws;docker;jenkins;kubernetes,24611
+PixelDesign119,Backend Developer,flask;django;api;sql,14137
+FinTechPro199,Data Scientist,numpy;pandas;deep learning;statistics,20685
+GameForge168,Frontend Developer,javascript;react;css;vue,14860
+CodeCraft130,ML Engineer,ml;pytorch;python;tensorflow,8369
+AILabs1,Frontend Developer,css;react;javascript;html,21957
+AlgoWorks141,Frontend Developer,css;javascript;vue;react,18973
+TechSoft16,Data Scientist,numpy;deep learning;statistics;python,22560
+GameForge111,UI UX Designer,figma;ux;ui;prototyping,13190
+VisionAI49,Cloud Engineer,docker;aws;linux;kubernetes,20352
+DesignHub134,Software Developer,sql;java;git;spring,12542
+WebSpark162,DevOps Engineer,jenkins;kubernetes;docker;aws,19930
+VisionAI127,ML Engineer,python;tensorflow;ml;pytorch,15762
+AppWorks92,Cloud Engineer,docker;kubernetes;aws;linux,14591
+AIVision109,Web Developer,react;css;html;javascript,8162
+DesignHub89,Cloud Engineer,aws;kubernetes;docker;linux,23683
+CloudVerse170,Web Developer,css;bootstrap;javascript;react,16060
+DataLogic198,Frontend Developer,javascript;html;vue;css,11544
+TechNova65,UI UX Designer,figma;ux;prototyping;ui,16890
+SecureSoft145,Android Developer,java;kotlin;android;firebase,18584
+WebSpark63,Android Developer,android;java;kotlin;firebase,18288
+MobileLab68,Data Scientist,ml;deep learning;numpy;statistics,20378
+VisionAI16,UI UX Designer,figma;ux;ui;prototyping,13049
+AppWorks141,Frontend Developer,css;vue;react;javascript,12242
+AnalyticsHub21,ML Engineer,ml;python;tensorflow;pytorch,20291
+CloudVerse85,DevOps Engineer,docker;kubernetes;aws;jenkins,17005
+CloudStack63,Backend Developer,sql;django;api;python,22447
+CodeCraft198,Frontend Developer,html;javascript;react;vue,10100
+SoftTech77,Android Developer,kotlin;firebase;android;java,11446
+DesignHub120,Software Developer,java;spring;sql;git,18890
+InsightAI144,Cloud Engineer,aws;linux;docker;kubernetes,24355
+CodeCraft167,Data Scientist,python;statistics;numpy;deep learning,22911
+SoftTech168,Android Developer,kotlin;firebase;java;android,9774
+PixelDesign34,Cloud Engineer,kubernetes;docker;linux;aws,21503
+FinTechPro129,Data Scientist,deep learning;pandas;ml;statistics,18883
+VisionAI63,Web Developer,react;css;bootstrap;html,19147
+WebSpark100,Frontend Developer,css;html;javascript;react,9451
+AIVision117,Software Developer,sql;git;java;spring,13721
+TechNova34,DevOps Engineer,kubernetes;aws;jenkins;docker,17423
+DevSolutions170,Android Developer,firebase;android;java;kotlin,23735
+NetSecure16,Software Developer,java;git;spring;sql,9515
+DevSolutions101,Android Developer,android;java;kotlin;firebase,12560
+AnalyticsHub105,Cloud Engineer,aws;docker;linux;kubernetes,11798
+AppWorks140,ML Engineer,pytorch;ml;python;tensorflow,21825
+DataBridge135,Frontend Developer,javascript;vue;react;html,9236
+SecureNet9,UI UX Designer,prototyping;ux;ui;figma,23992
+DataCore7,Cybersecurity Analyst,python;security;network security;linux,13555
+DataBridge16,ML Engineer,ml;pytorch;tensorflow;python,8551
+FinTechPro135,Android Developer,firebase;kotlin;java;android,12966
+DevSolutions14,Data Scientist,pandas;deep learning;numpy;python,9068
+AnalyticsHub56,Software Developer,sql;java;git;spring,23189
+TechSoft103,DevOps Engineer,jenkins;docker;kubernetes;aws,19652
+CodeCraft138,Frontend Developer,vue;react;javascript;css,12876
+AnalyticsHub18,Data Analyst,sql;python;powerbi;excel,13769
+TechNova130,DevOps Engineer,docker;aws;jenkins;kubernetes,13750
+AnalyticsHub141,Backend Developer,flask;django;api;sql,24951
+CloudStack59,Data Scientist,statistics;numpy;python;ml,13471
+InsightAI30,Data Scientist,pandas;numpy;python;ml,8189
+CodeCraft166,Frontend Developer,vue;react;html;css,15585
+DataLogic162,Data Scientist,ml;numpy;statistics;python,20912
+MobileLab134,Android Developer,android;java;kotlin;firebase,14180
+WebNest85,Data Analyst,sql;excel;powerbi;python,8970
+VisionAI50,Software Developer,sql;java;spring;git,15779
+PixelDesign75,Cybersecurity Analyst,linux;python;network security;security,11096
+GameForge26,Cloud Engineer,linux;kubernetes;docker;aws,21216
+AnalyticsHub72,ML Engineer,tensorflow;python;pytorch;ml,17368
+TechNova16,Data Scientist,numpy;python;pandas;statistics,15323
+CodeCraft108,Web Developer,react;javascript;bootstrap;html,17648
+CloudNet27,ML Engineer,python;ml;tensorflow;pytorch,17934
+WebNest158,UI UX Designer,figma;ui;ux;prototyping,12077
+FinTechPro80,Software Developer,sql;java;git;spring,14931
+WebNest158,Data Scientist,numpy;ml;pandas;statistics,21638
+DevSolutions172,ML Engineer,pytorch;python;ml;tensorflow,13401
+NetSecure84,Cloud Engineer,kubernetes;docker;aws;linux,14825
+NetSecure110,ML Engineer,python;pytorch;tensorflow;ml,14418
+TechSoft12,Data Analyst,powerbi;sql;python;tableau,15367
+SoftTech162,UI UX Designer,ui;ux;figma;prototyping,12641
+TechSoft19,Software Developer,sql;java;git;spring,23037
+SecureSoft183,Cybersecurity Analyst,linux;security;python;network security,20465
+VisionAI77,Frontend Developer,react;javascript;vue;css,14025
+AIVision1,Data Scientist,ml;python;pandas;numpy,19119
+GameForge99,Frontend Developer,vue;html;css;javascript,16503
+AILabs111,Cloud Engineer,linux;aws;docker;kubernetes,11375
+CodeCraft87,Backend Developer,sql;django;python;api,14618
+NetSecure102,Cybersecurity Analyst,security;network security;python;linux,13269
+DevSolutions156,Backend Developer,python;flask;api;django,15060
+AILabs164,Software Developer,spring;java;sql;git,20813
+DesignHub140,Cloud Engineer,kubernetes;aws;linux;docker,17869
+DevSolutions181,Data Scientist,ml;python;numpy;deep learning,13008
+WebSpark101,Cybersecurity Analyst,security;network security;python;linux,21732
+SecureSoft182,Data Analyst,excel;tableau;python;sql,22685
+SecureNet170,Software Developer,java;git;sql;spring,14041
+MobileLab127,UI UX Designer,ui;prototyping;figma;ux,8375
+CloudVerse54,DevOps Engineer,kubernetes;docker;aws;jenkins,18249
+CloudVerse52,Data Scientist,statistics;ml;numpy;python,24395
+GameForge196,Data Scientist,python;numpy;pandas;deep learning,17550
+TechNova112,Android Developer,firebase;kotlin;android;java,11765
+DesignHub164,Web Developer,html;javascript;css;react,11528
+CloudStack94,ML Engineer,python;tensorflow;pytorch;ml,15207
+DataBridge27,Cloud Engineer,docker;kubernetes;aws;linux,8480
+SecureNet62,Cybersecurity Analyst,security;linux;python;network security,10825
+WebCore41,Cloud Engineer,docker;aws;linux;kubernetes,22852
+WebSpark87,Backend Developer,python;django;api;sql,14079
+CodeSphere170,Cybersecurity Analyst,security;network security;python;linux,13359
+DesignHub172,Software Developer,java;git;sql;spring,18619
+AnalyticsHub38,Cloud Engineer,linux;docker;kubernetes;aws,20759
+FinTechPro55,Backend Developer,api;django;sql;flask,22237
+AIVision70,Data Scientist,numpy;deep learning;statistics;python,10284
+AppWorks26,Cybersecurity Analyst,security;linux;python;network security,23047
+CloudVerse48,Data Analyst,sql;excel;python;tableau,12190
+CodeSphere66,Android Developer,android;kotlin;firebase;java,23615
+DataCore40,Android Developer,firebase;java;android;kotlin,21756
+AppWorks169,Frontend Developer,javascript;css;react;html,13938
+AnalyticsHub127,ML Engineer,pytorch;tensorflow;python;ml,8344
+AppWorks112,Software Developer,sql;git;spring;java,19314
+AIVision120,Web Developer,html;react;javascript;css,22022
+CodeSphere133,Cloud Engineer,kubernetes;docker;aws;linux,22297
+CodeCraft175,Android Developer,kotlin;java;firebase;android,15549
+WebNest162,Web Developer,bootstrap;javascript;html;react,10218
+TechNova182,UI UX Designer,prototyping;figma;ui;ux,19206
+PixelDesign127,Cybersecurity Analyst,network security;security;python;linux,14618
+AppWorks158,ML Engineer,tensorflow;ml;python;pytorch,23065
+CodeCraft35,Data Scientist,python;numpy;pandas;ml,8845
+AIVision113,Frontend Developer,vue;javascript;css;html,22317
+SoftTech145,Android Developer,java;firebase;android;kotlin,20684
+SecureSoft57,Data Scientist,pandas;ml;python;numpy,15068
+FinTechPro166,Backend Developer,api;python;flask;sql,23966
+DataLogic55,Backend Developer,python;sql;flask;django,23555
+AILabs13,Web Developer,react;css;bootstrap;javascript,11929
+CodeSphere165,Frontend Developer,javascript;html;vue;css,9164
+CloudStack144,Backend Developer,api;flask;sql;python,15742
+GameForge172,Web Developer,javascript;html;react;css,11028
+CloudVerse129,Frontend Developer,html;react;vue;javascript,20244
+TechNova162,Data Analyst,excel;tableau;powerbi;sql,20372
+DataLogic98,Backend Developer,python;api;django;flask,18036
+DesignHub146,UI UX Designer,prototyping;ux;figma;ui,8728
+PixelDesign134,ML Engineer,ml;pytorch;tensorflow;python,17730
+AppWorks108,DevOps Engineer,docker;aws;kubernetes;jenkins,14118
+SoftTech49,Cybersecurity Analyst,linux;network security;python;security,20037
+SecureSoft89,Data Analyst,python;tableau;sql;excel,23177
+AnalyticsHub141,Cloud Engineer,kubernetes;linux;docker;aws,9733
+AlgoWorks83,Cybersecurity Analyst,linux;network security;python;security,16901
+SecureNet156,Android Developer,kotlin;firebase;java;android,14512
+TechSoft52,Backend Developer,sql;python;api;flask,24480
+DataLogic157,Cybersecurity Analyst,network security;security;linux;python,11666
+TechNova159,UI UX Designer,ui;prototyping;figma;ux,24711
+AppWorks177,Web Developer,css;react;javascript;bootstrap,8393
+PixelDesign32,Data Scientist,numpy;python;deep learning;statistics,23243
+FinTechPro12,Backend Developer,api;sql;flask;django,17950
+TechNova155,Web Developer,react;html;css;javascript,14414
+WebNest160,Frontend Developer,vue;react;css;javascript,19011
+SoftTech156,Web Developer,css;html;javascript;bootstrap,20541
+DataBridge22,Software Developer,git;sql;spring;java,17305
+GameForge13,UI UX Designer,ux;prototyping;ui;figma,9997
+CloudVerse103,Backend Developer,django;api;flask;sql,10247
+CodeCraft120,Data Analyst,python;sql;excel;powerbi,21868
+DataLogic105,ML Engineer,tensorflow;python;pytorch;ml,13538
+AIVision73,Frontend Developer,html;react;vue;javascript,8890
+SecureSoft54,Web Developer,html;javascript;bootstrap;css,22656
+MobileLab52,Frontend Developer,javascript;vue;react;css,15131
+AppWorks108,Cloud Engineer,linux;kubernetes;docker;aws,14489
+SoftTech196,Backend Developer,sql;python;django;flask,10170
+CloudNet36,Cybersecurity Analyst,python;network security;linux;security,15690
+SecureSoft49,Cloud Engineer,docker;aws;linux;kubernetes,22770
+InsightAI66,Software Developer,sql;git;spring;java,10688
+AppWorks171,Cybersecurity Analyst,python;security;linux;network security,14965
+TechSoft173,Data Scientist,numpy;deep learning;pandas;python,18915
+DataBridge19,Cloud Engineer,docker;kubernetes;linux;aws,11690
+WebNest109,Software Developer,sql;git;spring;java,24879
+DesignHub180,Cybersecurity Analyst,linux;security;network security;python,24105
+PixelDesign173,DevOps Engineer,aws;docker;kubernetes;jenkins,21040
+AppWorks180,Data Analyst,sql;tableau;powerbi;python,18705
+DataLogic61,Cybersecurity Analyst,python;security;network security;linux,23546
+DataBridge116,Backend Developer,api;flask;django;sql,13064
+SoftTech11,Cybersecurity Analyst,network security;security;linux;python,17907
+DataLogic51,Web Developer,css;react;html;javascript,22370
+AnalyticsHub130,Data Scientist,statistics;ml;python;pandas,22364
+CloudStack98,Software Developer,git;sql;java;spring,10949
+AlgoWorks6,Web Developer,react;css;bootstrap;html,13216
+DataCore98,DevOps Engineer,aws;jenkins;kubernetes;docker,13050
+GameForge93,ML Engineer,pytorch;python;ml;tensorflow,13426
+SecureSoft141,Cloud Engineer,linux;kubernetes;docker;aws,19796
+AIVision113,Data Analyst,excel;powerbi;sql;tableau,14224
+WebSpark89,ML Engineer,pytorch;ml;tensorflow;python,11404
+PixelDesign92,Software Developer,sql;git;spring;java,20716
+AIVision118,Data Analyst,tableau;python;excel;sql,21687
+TechSoft120,Backend Developer,api;flask;sql;python,14708
+NetSecure111,UI UX Designer,prototyping;figma;ui;ux,9745
+PixelDesign188,Android Developer,java;kotlin;android;firebase,14426
+WebCore154,Backend Developer,flask;sql;python;api,18144
+CodeCraft169,Android Developer,firebase;android;kotlin;java,16635
+DataCore67,Cloud Engineer,aws;docker;kubernetes;linux,18463
+DataLogic180,Data Analyst,excel;sql;tableau;powerbi,15873
+DesignHub52,Data Analyst,python;excel;powerbi;tableau,21553
+MobileLab99,Android Developer,java;kotlin;android;firebase,9521
+DataBridge26,Web Developer,html;javascript;css;bootstrap,19982
+CloudNet65,ML Engineer,ml;tensorflow;python;pytorch,19961
+CloudNet161,Android Developer,android;firebase;kotlin;java,22169
+CodeSphere186,Cloud Engineer,aws;docker;kubernetes;linux,20151
+NetSecure113,Backend Developer,flask;sql;python;django,18876
+CloudVerse188,Data Scientist,python;numpy;pandas;ml,17843
+TechSoft70,Data Analyst,python;excel;tableau;powerbi,9372
+CloudVerse106,UI UX Designer,ux;figma;ui;prototyping,14366
+CodeSphere10,Cybersecurity Analyst,linux;python;network security;security,9892
+AlgoWorks122,ML Engineer,pytorch;tensorflow;ml;python,22917
+WebSpark71,DevOps Engineer,jenkins;aws;kubernetes;docker,10836
+DesignHub190,UI UX Designer,prototyping;ui;ux;figma,10966
+DataBridge60,Android Developer,kotlin;java;android;firebase,23592
+CodeCraft173,Backend Developer,python;django;sql;flask,9729
+CodeCraft5,Android Developer,java;kotlin;android;firebase,12602
+AppWorks29,UI UX Designer,ux;figma;ui;prototyping,20349
+DesignHub35,DevOps Engineer,docker;kubernetes;jenkins;aws,16806
+AnalyticsHub108,Frontend Developer,html;react;css;vue,14694
+DataCore111,Data Analyst,powerbi;excel;sql;python,24170
+DevSolutions125,Frontend Developer,javascript;react;css;html,22882
+MobileLab113,UI UX Designer,ui;ux;prototyping;figma,16248
+CloudStack200,Data Scientist,numpy;pandas;python;ml,16873
+DataCore7,UI UX Designer,figma;ux;prototyping;ui,13609
+AIVision71,DevOps Engineer,docker;jenkins;kubernetes;aws,15160
+InsightAI126,Frontend Developer,html;javascript;vue;react,12443
+SecureNet140,Data Analyst,sql;excel;powerbi;tableau,16170
+DataBridge127,ML Engineer,tensorflow;python;pytorch;ml,8105
+CodeSphere54,Software Developer,sql;java;git;spring,15233
+DataBridge140,Frontend Developer,vue;react;javascript;html,22694
+DataBridge31,Data Scientist,numpy;pandas;ml;statistics,20893
+CloudVerse22,Backend Developer,api;python;sql;flask,20023
+SecureSoft11,Data Scientist,pandas;numpy;python;deep learning,23278
+CloudNet93,Frontend Developer,javascript;html;css;react,22374
+AppWorks174,Web Developer,html;bootstrap;css;javascript,22685
+DataCore14,Cybersecurity Analyst,network security;python;security;linux,21374
+MobileLab98,Frontend Developer,javascript;react;html;vue,9604
+DataLogic46,Cloud Engineer,kubernetes;aws;docker;linux,12352
+DevSolutions161,Backend Developer,django;api;flask;sql,10079
+SoftTech49,DevOps Engineer,docker;kubernetes;jenkins;aws,13490
+SecureNet9,Cybersecurity Analyst,network security;python;linux;security,22978
+WebSpark168,ML Engineer,python;pytorch;tensorflow;ml,19905
+PixelDesign109,Android Developer,java;android;firebase;kotlin,16909
+DevSolutions170,Cybersecurity Analyst,network security;linux;python;security,17001
+DataCore160,Android Developer,firebase;java;kotlin;android,12704
+CloudVerse169,UI UX Designer,figma;prototyping;ux;ui,20369
+WebNest26,Cybersecurity Analyst,security;linux;network security;python,23738
+WebNest180,Cybersecurity Analyst,security;python;network security;linux,23409
+WebCore7,Data Analyst,powerbi;excel;sql;python,12497
+VisionAI66,Frontend Developer,vue;react;css;javascript,12480
+VisionAI59,Data Analyst,excel;sql;tableau;python,19602
+SoftTech165,Cloud Engineer,aws;kubernetes;linux;docker,22538
+AnalyticsHub48,Cybersecurity Analyst,python;network security;linux;security,8719
+DataLogic98,Cloud Engineer,docker;kubernetes;aws;linux,13275
+DataCore66,Backend Developer,django;sql;python;api,11657
+AIVision73,Backend Developer,flask;python;sql;api,8689
+NetSecure178,Android Developer,firebase;java;android;kotlin,9832
+DevSolutions114,Data Scientist,statistics;numpy;ml;pandas,12364
+TechSoft193,Data Scientist,statistics;python;ml;pandas,15127
+CloudVerse159,UI UX Designer,ui;figma;prototyping;ux,14854
+AppWorks33,Data Analyst,powerbi;tableau;excel;sql,9472
+AppWorks72,UI UX Designer,prototyping;ux;ui;figma,23977
+GameForge180,Backend Developer,sql;django;flask;python,14117
+AnalyticsHub100,Software Developer,spring;git;sql;java,16466
+AppWorks92,UI UX Designer,figma;ui;prototyping;ux,9694
+VisionAI25,Backend Developer,sql;api;python;django,9698
+WebNest16,Web Developer,html;react;css;javascript,15064
+PixelDesign97,ML Engineer,ml;pytorch;tensorflow;python,19400
+CloudVerse60,Software Developer,sql;git;spring;java,18459
+GameForge175,Backend Developer,python;sql;flask;django,13319
+CloudStack19,Android Developer,firebase;android;kotlin;java,15763
+AnalyticsHub53,Cloud Engineer,aws;docker;kubernetes;linux,17600
+CodeSphere12,Cybersecurity Analyst,python;linux;network security;security,22119
+MobileLab7,Android Developer,java;kotlin;firebase;android,10348
+SoftTech133,Cybersecurity Analyst,security;linux;network security;python,10303
+VisionAI52,Frontend Developer,html;css;react;vue,18650
+SecureNet103,Android Developer,android;kotlin;java;firebase,24758
+TechSoft12,Software Developer,sql;git;java;spring,16751
+DataCore134,Frontend Developer,react;vue;javascript;html,23011
+AlgoWorks200,DevOps Engineer,aws;kubernetes;jenkins;docker,19294
+AILabs199,Backend Developer,api;sql;django;python,10658
+CloudStack48,Frontend Developer,html;css;javascript;vue,15166
+AnalyticsHub126,Backend Developer,api;sql;python;django,15043
+PixelDesign28,DevOps Engineer,kubernetes;docker;jenkins;aws,22981
+SecureNet170,UI UX Designer,prototyping;ux;ui;figma,11925
+SecureSoft79,UI UX Designer,ui;ux;figma;prototyping,16541
+SecureSoft31,Data Scientist,pandas;statistics;python;deep learning,11307
+CloudStack21,Backend Developer,api;sql;python;flask,21336
+CloudStack174,DevOps Engineer,docker;kubernetes;jenkins;aws,16525
+AILabs126,Data Analyst,sql;python;excel;powerbi,16676
+DevSolutions144,UI UX Designer,ui;figma;ux;prototyping,13441
+WebNest100,DevOps Engineer,jenkins;docker;kubernetes;aws,23040
+TechSoft147,Android Developer,firebase;kotlin;android;java,23979
+DesignHub17,Cloud Engineer,kubernetes;linux;aws;docker,13453
+SecureSoft60,Cybersecurity Analyst,linux;network security;security;python,12194
+PixelDesign76,Software Developer,sql;spring;java;git,24613
+SecureNet55,Web Developer,react;html;bootstrap;javascript,24577
+AlgoWorks136,DevOps Engineer,docker;jenkins;kubernetes;aws,21421
+DataCore165,Cybersecurity Analyst,python;linux;network security;security,19051
+SecureSoft156,Data Analyst,excel;powerbi;tableau;sql,18125
+AIVision123,UI UX Designer,prototyping;figma;ux;ui,11385
+CodeSphere19,Backend Developer,flask;sql;django;python,22080
+DevSolutions71,Data Scientist,statistics;numpy;deep learning;ml,20716
+NetSecure181,Web Developer,javascript;bootstrap;html;css,12085
+AIVision117,Software Developer,git;spring;sql;java,13528
+AILabs103,Cloud Engineer,kubernetes;docker;aws;linux,20849
+CloudVerse79,ML Engineer,pytorch;ml;tensorflow;python,9091
+DataCore133,Software Developer,spring;java;sql;git,13830
+DataCore69,Data Scientist,python;pandas;deep learning;ml,14312
+FinTechPro52,Frontend Developer,vue;react;javascript;css,13610
+CodeSphere180,Cybersecurity Analyst,security;python;network security;linux,21272
+WebSpark184,Software Developer,sql;git;java;spring,15944
+TechSoft13,DevOps Engineer,jenkins;aws;docker;kubernetes,19450
+DevSolutions140,Cloud Engineer,kubernetes;docker;aws;linux,10295
+SoftTech136,Cloud Engineer,docker;aws;kubernetes;linux,11970
+FinTechPro179,ML Engineer,tensorflow;ml;python;pytorch,11284
+DataBridge107,Data Scientist,python;pandas;deep learning;statistics,16787
+SoftTech36,Cybersecurity Analyst,linux;network security;security;python,13802
+FinTechPro13,ML Engineer,tensorflow;python;pytorch;ml,10809
+DevSolutions14,Web Developer,react;javascript;css;bootstrap,22943
+AlgoWorks149,Web Developer,react;bootstrap;css;html,18842
+InsightAI8,Software Developer,git;java;sql;spring,21811
+WebSpark175,Software Developer,sql;java;spring;git,14348
+TechSoft120,Android Developer,kotlin;java;android;firebase,16245
+VisionAI27,Data Scientist,statistics;ml;pandas;deep learning,9517
+AILabs192,Cloud Engineer,aws;kubernetes;linux;docker,14294
+InsightAI21,Cybersecurity Analyst,security;python;linux;network security,20114
+FinTechPro64,DevOps Engineer,jenkins;aws;kubernetes;docker,19173
+AlgoWorks130,Data Analyst,tableau;powerbi;sql;python,10689
+CloudNet103,Web Developer,bootstrap;html;css;javascript,17392
+SecureSoft63,Android Developer,kotlin;android;java;firebase,19327
+PixelDesign2,Data Analyst,sql;tableau;powerbi;python,20458
+PixelDesign175,ML Engineer,pytorch;python;ml;tensorflow,8908
+InsightAI38,DevOps Engineer,aws;kubernetes;jenkins;docker,24996
+WebCore174,UI UX Designer,figma;prototyping;ui;ux,15166
+FinTechPro134,Data Scientist,python;ml;numpy;deep learning,13027
+TechSoft1,Web Developer,javascript;html;css;react,14902
+DataCore154,Data Analyst,python;excel;tableau;powerbi,14633
+WebSpark81,Android Developer,firebase;java;android;kotlin,16342
+CodeSphere5,Data Analyst,python;excel;sql;tableau,17559
+AlgoWorks1,Data Scientist,statistics;numpy;deep learning;pandas,22158
+TechNova117,Backend Developer,api;sql;flask;django,11985
+CodeSphere61,Backend Developer,flask;sql;django;python,12838
+TechNova148,Cybersecurity Analyst,security;network security;linux;python,13452
+AnalyticsHub166,Cybersecurity Analyst,network security;linux;python;security,21136
+CloudVerse194,Frontend Developer,html;css;react;javascript,11421
+SecureSoft169,ML Engineer,pytorch;tensorflow;ml;python,17186
+TechSoft67,Cloud Engineer,kubernetes;docker;linux;aws,14508
+GameForge74,Backend Developer,sql;django;python;api,8672
+MobileLab26,Backend Developer,api;flask;python;django,8432
+WebNest2,Cybersecurity Analyst,security;python;network security;linux,24171
+TechNova84,Web Developer,javascript;react;bootstrap;css,22555
+CodeCraft188,DevOps Engineer,aws;jenkins;kubernetes;docker,24226
+InsightAI190,Cybersecurity Analyst,python;network security;security;linux,9805
+TechNova182,Web Developer,css;javascript;html;react,19741
+WebCore144,Cybersecurity Analyst,linux;security;network security;python,19708
+AILabs15,Web Developer,javascript;css;html;bootstrap,20841
+AlgoWorks53,Android Developer,java;android;firebase;kotlin,11509
+AILabs150,DevOps Engineer,aws;jenkins;kubernetes;docker,10289
+WebCore92,Web Developer,react;html;bootstrap;javascript,20252
+DevSolutions113,Cloud Engineer,docker;aws;linux;kubernetes,12839
+AIVision94,Android Developer,kotlin;android;java;firebase,19504
+AnalyticsHub47,ML Engineer,tensorflow;python;ml;pytorch,8084
+AnalyticsHub194,Cybersecurity Analyst,security;network security;python;linux,14700
+CloudVerse185,Frontend Developer,react;css;vue;html,22668
+CloudNet122,Cybersecurity Analyst,security;linux;python;network security,15166
+DataCore122,Android Developer,android;java;firebase;kotlin,19052
+TechNova66,Data Scientist,numpy;ml;pandas;python,22240
+PixelDesign124,Data Analyst,powerbi;sql;python;tableau,23611
+SecureSoft120,Android Developer,firebase;kotlin;java;android,9647
+PixelDesign193,Web Developer,javascript;react;bootstrap;css,24897
+AIVision171,Web Developer,javascript;css;html;react,16649
+SoftTech19,Backend Developer,sql;flask;django;python,16833
+AnalyticsHub17,Backend Developer,django;flask;api;python,15784
+WebCore174,Software Developer,git;sql;spring;java,20310
+AIVision97,Cybersecurity Analyst,linux;python;security;network security,24220
+CodeSphere158,Data Scientist,ml;numpy;statistics;deep learning,20369
+DesignHub15,Data Scientist,numpy;statistics;ml;deep learning,24963
+MobileLab72,Data Scientist,statistics;ml;numpy;deep learning,20219
+DataCore154,Software Developer,git;java;sql;spring,18794
+GameForge37,UI UX Designer,figma;ui;prototyping;ux,20823
+CodeSphere146,Software Developer,git;spring;java;sql,10615
+WebCore16,Data Analyst,sql;tableau;excel;powerbi,17507
+CloudStack42,Android Developer,android;java;kotlin;firebase,12911
+MobileLab144,Cloud Engineer,linux;docker;kubernetes;aws,12912
+TechSoft111,Web Developer,css;react;javascript;html,20803
+CloudNet74,Web Developer,bootstrap;html;javascript;css,15151
+GameForge86,Data Analyst,tableau;python;powerbi;sql,21226
+InsightAI180,Cloud Engineer,linux;kubernetes;aws;docker,17149
+SecureSoft129,Cloud Engineer,linux;kubernetes;docker;aws,17557
+DataLogic192,Web Developer,javascript;react;html;bootstrap,24247
+GameForge145,Backend Developer,api;sql;flask;python,12250
