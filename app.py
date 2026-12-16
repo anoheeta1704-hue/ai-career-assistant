@@ -279,47 +279,6 @@ def style_fig(fig, ax):
     ax.title.set_color("#c4b5fd")
 
 
-# ─────────────────────────────────────────
-#  LOGIN
-# ─────────────────────────────────────────
-if "logged_in" not in st.session_state:
-    st.session_state.logged_in = False
-
-if not st.session_state.logged_in:
-    st.markdown("<h1>🎓 AI Career Assistant</h1>", unsafe_allow_html=True)
-    st.markdown("<p style='text-align:center;color:#9ca3af;margin-bottom:2rem;'>Your intelligent placement companion</p>", unsafe_allow_html=True)
-
-    col1, col2, col3 = st.columns([1, 1.2, 1])
-    with col2:
-        st.markdown("""
-        <div style="
-            background:#0d0b1a;
-            border:1px solid #1e1a3a;
-            border-top:3px solid #7c3aed;
-            border-radius:16px;
-            padding:2rem 2rem 1.5rem;
-        ">
-            <p style="font-family:Syne,sans-serif;font-weight:700;font-size:1.1rem;
-               color:#c4b5fd;margin-bottom:0.2rem;text-align:center;">
-               🔐 Welcome Back
-            </p>
-            <p style="color:#6b7280;font-size:0.8rem;text-align:center;margin-bottom:1.2rem;">
-               Sign in to your dashboard
-            </p>
-        </div>
-        """, unsafe_allow_html=True)
-
-        username = st.text_input("Username", placeholder="Enter username")
-        password = st.text_input("Password", type="password", placeholder="Enter password")
-
-        if st.button("Sign In →", use_container_width=True):
-            if username == st.secrets["APP_USERNAME"] and password == st.secrets["APP_PASSWORD"]:
-                st.session_state.logged_in = True
-                st.success("Welcome back! Redirecting...")
-                st.rerun()
-            else:
-                st.error("Invalid credentials. Please try again.")
-    st.stop()
 
 
 # ─────────────────────────────────────────
