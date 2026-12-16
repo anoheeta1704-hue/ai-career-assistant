@@ -341,10 +341,7 @@ with st.sidebar:
     <hr style='border-color:#1e1a3a;'>
     """, unsafe_allow_html=True)
 
-    if st.button("⎋  Logout", use_container_width=True):
-        st.session_state.logged_in = False
-        st.rerun()
-
+    
 
 # ─────────────────────────────────────────
 #  LOAD ROLES
