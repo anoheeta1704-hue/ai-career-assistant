@@ -313,7 +313,7 @@ if not st.session_state.logged_in:
         password = st.text_input("Password", type="password", placeholder="Enter password")
 
         if st.button("Sign In →", use_container_width=True):
-            if username == "admin" and password == "1234":
+            if username == st.secrets["APP_USERNAME"] and password == st.secrets["APP_PASSWORD"]:
                 st.session_state.logged_in = True
                 st.success("Welcome back! Redirecting...")
                 st.rerun()
